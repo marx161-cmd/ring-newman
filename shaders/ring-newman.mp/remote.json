@@ -1,0 +1,159 @@
+{
+ "controlPad": {
+  "name": "ring_newman",
+  "orientation": "PORTRAIT",
+  "width": 1280,
+  "height": 2587
+ },
+ "controlPadItems": [
+  {
+   "itemIdentifier": "xb_lb",
+   "controlPadId": 11,
+   "offsetX": 190,
+   "offsetY": 300,
+   "scale": 1.3,
+   "itemType": "BUTTON",
+   "properties": "{\"text\": \"\\u25c0 BODY\", \"buttonColor\": 18391076165067472896}"
+  },
+  {
+   "itemIdentifier": "xb_rb",
+   "controlPadId": 11,
+   "offsetX": 1090,
+   "offsetY": 300,
+   "scale": 1.3,
+   "itemType": "BUTTON",
+   "properties": "{\"text\": \"BODY \\u25b6\", \"buttonColor\": 18391076165067472896}"
+  },
+  {
+   "itemIdentifier": "xb_lt",
+   "controlPadId": 11,
+   "offsetX": 190,
+   "offsetY": 620,
+   "scale": 1.3,
+   "itemType": "BUTTON",
+   "properties": "{\"text\": \"SLOWER\", \"buttonColor\": 18391076165067472896}"
+  },
+  {
+   "itemIdentifier": "xb_rt",
+   "controlPadId": 11,
+   "offsetX": 1090,
+   "offsetY": 620,
+   "scale": 1.3,
+   "itemType": "BUTTON",
+   "properties": "{\"text\": \"FASTER\", \"buttonColor\": 18391076165067472896}"
+  },
+  {
+   "itemIdentifier": "xb_view",
+   "controlPadId": 11,
+   "offsetX": 500,
+   "offsetY": 460,
+   "scale": 0.9,
+   "itemType": "BUTTON",
+   "properties": "{\"text\": \"VIEW\", \"buttonColor\": 18391076165067472896}"
+  },
+  {
+   "itemIdentifier": "xb_menu",
+   "controlPadId": 11,
+   "offsetX": 780,
+   "offsetY": 460,
+   "scale": 0.9,
+   "itemType": "BUTTON",
+   "properties": "{\"text\": \"HOME\", \"buttonColor\": 18391076165067472896}"
+  },
+  {
+   "itemIdentifier": "xb_y",
+   "controlPadId": 11,
+   "offsetX": 1000,
+   "offsetY": 980,
+   "scale": 1.1,
+   "itemType": "BUTTON",
+   "properties": "{\"text\": \"Y\", \"buttonColor\": 18439645944468209664}"
+  },
+  {
+   "itemIdentifier": "xb_x",
+   "controlPadId": 11,
+   "offsetX": 820,
+   "offsetY": 1160,
+   "scale": 1.1,
+   "itemType": "BUTTON",
+   "properties": "{\"text\": \"X\", \"buttonColor\": 18395673845953462272}"
+  },
+  {
+   "itemIdentifier": "xb_b",
+   "controlPadId": 11,
+   "offsetX": 1180,
+   "offsetY": 1160,
+   "scale": 1.1,
+   "itemType": "BUTTON",
+   "properties": "{\"text\": \"B\", \"buttonColor\": 18446463019639635968}"
+  },
+  {
+   "itemIdentifier": "xb_a",
+   "controlPadId": 11,
+   "offsetX": 1000,
+   "offsetY": 1340,
+   "scale": 1.1,
+   "itemType": "BUTTON",
+   "properties": "{\"text\": \"A\", \"buttonColor\": 18387859114303684608}"
+  },
+  {
+   "itemIdentifier": "xb_ls",
+   "controlPadId": 11,
+   "offsetX": 340,
+   "offsetY": 1250,
+   "scale": 1.6,
+   "itemType": "JOYSTICK",
+   "properties": "{\"backgroundColor\": 18386554857289940992, \"handleColor\": 18413117340230090752, \"label\": \"spin\", \"showCoordinates\": false, \"showValues\": false}"
+  },
+  {
+   "itemIdentifier": "xb_up",
+   "controlPadId": 11,
+   "offsetX": 340,
+   "offsetY": 1760,
+   "scale": 0.8,
+   "itemType": "BUTTON",
+   "properties": "{\"text\": \"\\u25b2\", \"buttonColor\": 18391076165067472896}"
+  },
+  {
+   "itemIdentifier": "xb_left",
+   "controlPadId": 11,
+   "offsetX": 180,
+   "offsetY": 1920,
+   "scale": 0.8,
+   "itemType": "BUTTON",
+   "properties": "{\"text\": \"\\u25c0 AUTO\", \"buttonColor\": 18391076165067472896}"
+  },
+  {
+   "itemIdentifier": "xb_right",
+   "controlPadId": 11,
+   "offsetX": 500,
+   "offsetY": 1920,
+   "scale": 0.8,
+   "itemType": "BUTTON",
+   "properties": "{\"text\": \"COLOUR \\u25b6\", \"buttonColor\": 18391076165067472896}"
+  },
+  {
+   "itemIdentifier": "xb_down",
+   "controlPadId": 11,
+   "offsetX": 340,
+   "offsetY": 2080,
+   "scale": 0.8,
+   "itemType": "BUTTON",
+   "properties": "{\"text\": \"\\u25bc\", \"buttonColor\": 18391076165067472896}"
+  },
+  {
+   "itemIdentifier": "xb_rs",
+   "controlPadId": 11,
+   "offsetX": 940,
+   "offsetY": 1900,
+   "scale": 1.6,
+   "itemType": "JOYSTICK",
+   "properties": "{\"backgroundColor\": 18386554857289940992, \"handleColor\": 18413117340230090752, \"label\": \"roll / dolly\", \"showCoordinates\": false, \"showValues\": false}"
+  }
+ ],
+ "connectionConfig": {
+  "controlPadId": 11,
+  "connectionType": "MQTT_V5",
+  "configJson": "{\"brokerIp\": \"YOUR_BROKER_IP\", \"qos\": 0, \"password\": \"****\"}"
+ }
+}

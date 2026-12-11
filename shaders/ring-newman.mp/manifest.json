@@ -1,0 +1,80 @@
+{
+  "canvas": [
+    1080,
+    2410
+  ],
+  "buffers": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "wiring": {
+    "A": {
+      "0": {
+        "type": "buffer",
+        "id": "B"
+      }
+    },
+    "B": {
+      "0": {
+        "type": "self"
+      }
+    },
+    "C": {
+      "0": {
+        "type": "buffer",
+        "id": "A"
+      }
+    },
+    "D": {
+      "0": {
+        "type": "buffer",
+        "id": "C"
+      }
+    },
+    "Image": {
+      "0": {
+        "type": "buffer",
+        "id": "A"
+      },
+      "1": {
+        "type": "buffer",
+        "id": "D"
+      },
+      "2": {
+        "type": "buffer",
+        "id": "B"
+      }
+    }
+  },
+  "static_textures": {
+    "u_sunmap": "textures/pulsar_orrery/dwarf.npy",
+    "u_chromomap": "textures/pulsar_orrery/chromo.npy",
+    "u_giantmap": "textures/pulsar_orrery/giant.npy",
+    "u_rockmap": "textures/pulsar_orrery/rock.npy",
+    "u_ringprof": "textures/pulsar_orrery/ringprof.npy",
+    "u_skymap": "textures/pulsar_orrery/skymap.npy",
+    "u_atlasA": "textures/binary_orrery/atlas_albedo.npy",
+    "u_atlasX": "textures/binary_orrery/atlas_aux.npy",
+    "u_kntable": "textures/kerr_v7/kn_disk_table_isco_20.npy",
+    "u_diskvol": "textures/kerr_v7/kn/disk_vol_kn_tex.npy"
+  },
+  "static_texture_filters": {
+    "u_sunmap": "linear_mip",
+    "u_chromomap": "linear_mip",
+    "u_giantmap": "linear_mip",
+    "u_rockmap": "linear_mip",
+    "u_skymap": "linear_mip",
+    "u_atlasA": "linear_mip",
+    "u_atlasX": "linear_mip",
+    "u_diskvol": "volume"
+  },
+  "fps": 30,
+  "compute": {
+    "script": "sim.py"
+  },
+  "carry_state": [
+    "B"
+  ]
+}

@@ -1,0 +1,39 @@
+#ifdef K_MAPCLEAR
+layout(local_size_x = 16, local_size_y = 16) in;
+layout(r32ui, binding = 1) uniform writeonly uimage2D mapCnt;
+void main() {
+    ivec2 p = ivec2(gl_GlobalInvocationID.xy);
+    if (p.x < MAP_N && p.y < MAP_N) imageStore(mapCnt, p, uvec4(0u));
+}
+#endif
+
+#ifdef K_MAPBIN
+layout(local_size_x = 16, local_size_y = 16) in;
+layout(rgba32f, binding = 0) uniform readonly image2D posImg;
+layout(r32ui,   binding = 1) uniform uimage2D mapCnt;
+uniform vec3 u_hole;
+uniform float u_mapHalf;
+uniform float u_zMax;
+void main() {
+    ivec2 ip = ivec2(gl_GlobalInvocationID.xy);
+    ivec2 sz = imageSize(posImg);
+    if (ip.x >= sz.x || ip.y >= sz.y) return;
+    vec4 x = imageLoad(posImg, ip);
+    if (x.w < 0.5) return;
+    vec3 rel = x.xyz - u_hole;
+    if (abs(rel.z) > u_zMax) return;
+    ivec2 q = ivec2(floor((rel.xy + u_mapHalf) * (float(MAP_N) / (2.0 * u_mapHalf))));
+    if (q.x < 0 || q.y < 0 || q.x >= MAP_N || q.y >= MAP_N) return;
+    imageAtomicAdd(mapCnt, q, 1u);
+}
+#endif
+
+#ifdef K_MAPRESOLVE
+layout(local_size_x = 16, local_size_y = 16) in;
+layout(r32ui, binding = 1) uniform readonly uimage2D mapCnt;
+layout(r16f,  binding = 2) uniform writeonly image2D mapF;
+void main() {
+    ivec2 p = ivec2(gl_GlobalInvocationID.xy);
+    if (p.x < MAP_N && p.y < MAP_N) imageStore(mapF, p, vec4(float(imageLoad(mapCnt, p).r), 0.0, 0.0, 0.0));
+}
+#endif
